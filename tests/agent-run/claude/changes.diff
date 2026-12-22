@@ -1,0 +1,62 @@
+diff --git a/journals/2027_01_04.md b/journals/2027_01_04.md
+index 217aa35..8abbd58 100644
+--- a/journals/2027_01_04.md
++++ b/journals/2027_01_04.md
+@@ -1,4 +1,4 @@
+ - Read about sowing dates, see ((6a1f0c2e-0000-4000-8000-000000000002))
+ - Called [[Seed shop]]
+ 	- They close at 18:00
+-	- Asked about ((6a1f0c2e-0000-4000-8000-000000000008)), they don't sell taps
+\ No newline at end of file
++	- Asked about ((6a1f0c2e-0000-4000-8000-000000000004)), they don't sell taps
+\ No newline at end of file
+diff --git a/journals/2027_01_11.md b/journals/2027_01_11.md
+new file mode 100644
+index 0000000..f1d6ca9
+--- /dev/null
++++ b/journals/2027_01_11.md
+@@ -0,0 +1,2 @@
++- The seeds are ordered: ((6a1f0c2e-0000-4000-8000-000000000001))
++- The compost needs turning this week: ((12b3193d-5ac6-4aa9-adff-c8670014b293))
+diff --git a/pages/Garden plan.md b/pages/Garden plan.md
+index 401b966..b65ee84 100644
+--- a/pages/Garden plan.md	
++++ b/pages/Garden plan.md	
+@@ -1,7 +1,7 @@
+ tags:: home, outdoor
+ 
+ - ## Beds
+-	- TODO [#A] Order seeds
++	- DONE [#A] Order seeds
+ 	  id:: 6a1f0c2e-0000-4000-8000-000000000001
+ 	  SCHEDULED: <2027-01-09 Sat>
+ 	  :LOGBOOK:
+@@ -16,13 +16,10 @@ tags:: home, outdoor
+ 		- 120 x 80 cm
+ 		- Needs two bags of compost
+ - Compost bin
++  id:: 12b3193d-5ac6-4aa9-adff-c8670014b293
+   Turn it every two weeks.
+ 	- Kitchen scraps go in the left half
+ 	- Leaves go in the right half
+-- Water butt
+-  id:: 6a1f0c2e-0000-4000-8000-000000000004
+-	- Holds 200 litres
+-	- DOING Fix the tap
+ - Label template, printed on the seed packets
+   ```
+   - name of the plant
+diff --git a/pages/projects___balcony.md b/pages/projects___balcony.md
+index b84b372..bed4f81 100644
+--- a/pages/projects___balcony.md
++++ b/pages/projects___balcony.md
+@@ -3,3 +3,9 @@
+   DEADLINE: <2027-04-03 Sat>
+ - Open tasks
+   {{query (and [[projects/balcony]] (task TODO LATER))}}
++	- TODO Buy potting soil
++	  SCHEDULED: <2027-01-16 Sat>
++- Water butt
++  id:: 6a1f0c2e-0000-4000-8000-000000000004
++	- Holds 200 litres
++	- DOING Fix the tap

@@ -1,0 +1,6 @@
+{:meta/version 1
+ :preferred-format "Markdown"
+ :preferred-workflow :todo
+ ;; Keep agent instructions out of the graph
+ :hidden ["/AGENTS.md" "/CLAUDE.md"]
+ :file/name-format :triple-lowbar}

@@ -1,0 +1,2 @@
+journals/2027_01_04.md:4: error: broken reference ((6a1f0c2e-0000-4000-8000-000000000008))
+6 files, 4 ids, 5 references: 1 errors, 0 warnings
